@@ -1,0 +1,12 @@
+al 00f7 .ZeroEnd
+al 00f7 .ZeroStart
+al 0801 .startup
+al 0880 .main
+al 0890 .putpch
+al 08f3 .rand
+al 091a .spentry
+al 091b .giocharmap
+al 091c .seed
+al 091e .BSSStart
+al 091e .BSSEnd
+al 9f00 .StackEnd

@@ -1,0 +1,1572 @@
+--------------------------------------------------------------------
+main: D:/Workspace/CommanderX16/C/Oscar64/04_lowercase/lowercase.c:4
+$00 R0(P), 
+L0: <= D-1: (1)  P-1 D:/Workspace/CommanderX16/C/Oscar64/04_lowercase/lowercase.c
+0000 (   7)		STOREC1		<-	V(0 '')+0 , CC:3	{}
+0001 (   7)		CALLN		<-	V(1 'iocharmap')+0 	{}
+0002 (  10)		CONST	R0(P)[0..0]	<-	CG0(24:0 '')	{S}
+0003 (  10)		STOREF2		<-	V(0 '')+0 , R0(PF)+0 {V(24 '')} [0..0]	{}
+0004 (  10)		CALLN		<-	V(2 'printf')+0 	{}
+0005 (  12)		RETV		<-	CI:0	{}
+--------------------------------------------------------------------
+iocharmap: C:/Program Files/oscar64/include/conio.h:19
+$00 R0(C), $00 R1(B), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 181)		LOADZ1	R0(C)[0..3]	<-	V(0 '')+0 	{S}
+0001 ( 181)		STOREG1		<-	V(6 'giocharmap')+0 , R0(C)[0..3]	{}
+0002 ( 183)		RELOP19	R1(B)[0..1]	<-	R0(C)[0..3], CC:2	{S}
+0003 ( 183)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 1
+		==> 2
+L1: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 184)		CONST	R0(C)[142..142]	<-	CI:142	{S}
+0001 ( 193)		JSR		<-	R0(CF)[142..142], V(-1 '')+0 	{V}
+0002 ( 184)		JUMP		<-		{}
+		==> 3
+L3: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 188)		RET		<-		{}
+L2: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 185)		RELOP19	R0(B)[0..1]	<-	R0(CF)[0..3], CC:3	{S}
+0001 ( 185)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 5
+		==> 3
+L5: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 186)		CONST	R0(C)[14..14]	<-	CI:14	{S}
+0001 ( 193)		JSR		<-	R0(CF)[14..14], V(-1 '')+0 	{V}
+0002 ( 186)		JUMP		<-		{}
+		==> 3
+--------------------------------------------------------------------
+printf: C:/Program Files/oscar64/include/stdio.h:18
+$00 R0(P), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 557)		STOREG1		<-	V(-1 'sstack')+7 , CB:1	{}
+0001 ( 556)		CONST	R0(P)[0..0]	<-	CG50(23:0 'buff' A)	{S}
+0002 ( 557)		STOREG2		<-	V(-1 'sstack')+1 , R0(PF)+0 {V(23 'buff' A)} [0..0]	{}
+0003 ( 557)		LOADP2	R0(P)	<-	V(0 '')+0 	{A}
+0004 ( 557)		STOREG2		<-	V(-1 'sstack')+3 , R0(PF)	{}
+0005 ( 557)		CONST	R0(P)[2..2]	<-	CP2(0:2 '')	{S}
+0006 ( 557)		STOREG2		<-	V(-1 'sstack')+5 , R0(PF)+0 {V(0 '')} [2..2]	{}
+0007 ( 557)		CALLN		<-	V(3 'sformat')+0 	{}
+0008 ( 558)		RET		<-		{}
+--------------------------------------------------------------------
+sformat: C:/Program Files/oscar64/include/stdio.c:350
+$00 R0(L), $14 R1(I), $16 R2(I), $18 R3(P), $1a R4(P), $1c R5(P), $04 R6(B), $1e R7(C), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 355)		CONST	R2(C)[0..0]	<-	CI:0	{}
+0001 ( 352)		LOADG2	R3(P)	<-	V(-1 'sstack')+3 	{}
+0002 ( 353)		LOADG2	R4(P)	<-	V(-1 'sstack')+1 	{}
+0003 ( 358)		JUMP		<-		{}
+		==> 1
+L1: <= D-1: (13) Head P642 C:/Program Files/oscar64/include/stdio.c
+0000 ( 358)		LOADI1	R1(C)[-128..255]	<-	R3(P)+0	{}
+0001 ( 358)		BRANCH		<-	R1(C)[-128..255]	{}
+		==> 2
+		==> 3
+L2: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 360)		RELOP19	R0(B)[0..1]	<-	R1(C)[-128..255], CC:37	{}
+0001 ( 360)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 4
+		==> 5
+L4: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 362)		BRANCH		<-	R2(C)	{}
+		==> 6
+		==> 7
+L6: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 362)		CONV37	R0(I)[0..255]	<-	R2(CF)	{}
+0001 ( 371)		CONST	R2(C)[0..0]	<-	CI:0	{}
+0002 ( 364)		LOADG1	R1(B)[0..1]	<-	V(-1 'sstack')+7 	{S}
+0003 ( 364)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 8
+		==> 9
+L8: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 367)		STOREC2		<-	V(1 '')+0 , R4(P)	{}
+0001 ( 366)		LEAI	R0(P)+0	<-	R4(P)+0, R0(IF)[0..255]	{}
+0002 ( 366)		STOREI1		<-	R0(PF)+0, CC:0	{}
+0003 ( 367)		CALLN		<-	V(4 'puts')+0 	{}
+0004 ( 362)		JUMP		<-		{}
+		==> 7
+L7: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 375)		STOREG2		<-	V(20 'si' A)+4 , CI:10	{}
+0001 ( 379)		STOREG1		<-	V(20 'si' A)+6 , CB:0	{}
+0002 ( 380)		STOREG1		<-	V(20 'si' A)+7 , CB:0	{}
+0003 ( 381)		STOREG1		<-	V(20 'si' A)+8 , CB:0	{}
+0004 ( 373)		LOADI1	R5(C)[-128..255]	<-	R3(P)+1	{}
+0005 ( 378)		STOREG1		<-	V(20 'si' A)+0 , CC:32	{}
+0006 ( 376)		STOREG1		<-	V(20 'si' A)+1 , CC:0	{}
+0007 ( 377)		STOREG1		<-	V(20 'si' A)+2 , CC:255	{}
+0008 ( 373)		LEAI	R3(P)+0	<-	R3(PF)+0, CI:2	{}
+0009 ( 385)		JUMP		<-		{}
+		==> 10
+L10: <= D-1: (2) Head P641 C:/Program Files/oscar64/include/stdio.c
+0000 ( 385)		RELOP19	R0(B)[0..1]	<-	R5(C)[-128..255], CC:43	{}
+0001 ( 385)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 12
+		==> 13
+L12: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 386)		STOREG1		<-	V(20 'si' A)+6 , CB:1	{}
+0001 ( 383)		JUMP		<-		{}
+		==> 392
+L392: <= D-1: (4)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 395)		LOADI1	R5(C)[-128..255]	<-	R3(P)+0	{}
+0001 ( 395)		LEAI	R3(P)+0	<-	R3(PF)+0, CI:1	{}
+0002 ( 383)		JUMP		<-		{}
+		==> 10
+L13: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 387)		RELOP19	R0(B)[0..1]	<-	R5(C)[-128..255], CC:48	{}
+0001 ( 387)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 14
+		==> 15
+L14: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 388)		STOREG1		<-	V(20 'si' A)+0 , CC:48	{}
+0001 ( 383)		JUMP		<-		{}
+		==> 392
+L15: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 389)		RELOP19	R0(B)[0..1]	<-	R5(C)[-128..255], CC:35	{}
+0001 ( 389)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 16
+		==> 17
+L16: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 390)		STOREG1		<-	V(20 'si' A)+8 , CB:1	{}
+0001 ( 383)		JUMP		<-		{}
+		==> 392
+L17: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 391)		RELOP19	R0(B)[0..1]	<-	R5(C)[-128..255], CC:45	{}
+0001 ( 391)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 18
+		==> 11
+L18: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 392)		STOREG1		<-	V(20 'si' A)+7 , CB:1	{}
+0001 ( 383)		JUMP		<-		{}
+		==> 392
+L11: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 398)		RELOP25	R0(B)[0..1]	<-	R5(C)[-128..255], CC:48	{}
+0001 ( 398)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 21
+		==> 20
+L21: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 398)		RELOP26	R0(B)[0..1]	<-	R5(C)[48..], CC:57	{}
+0001 ( 398)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 19
+		==> 20
+L19: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 401)		CONV37	R0(I)[48..57]	<-	R5(CF)[48..57]	{}
+0001 ( 400)		CONST	R1(C)[0..0]	<-	CI:0	{}
+0002 ( 403)		JUMP		<-		{}
+		==> 23
+L23: <= D-1: (2) Head P640 C:/Program Files/oscar64/include/stdio.c
+0000 ( 403)		CONV37	R1(I)[0..255]	<-	R1(CF)[0..2559]	{}
+0001 ( 403)		BINOP3	R1(I)[0..2550]	<-	R1(IF)[0..255], CI:10	{}
+0002 ( 403)		BINOP1	R0(I)[48..2607]	<-	R1(IF)[0..2550], R0(IF)[48..57]	{}
+0003 ( 403)		BINOP2	R1(I)[0..2559]	<-	R0(IF)[48..2607], CI:48	{}
+0004 ( 404)		LOADI1	R5(C)[-128..255]	<-	R3(P)+0	{}
+0005 ( 404)		LEAI	R3(P)+0	<-	R3(PF)+0, CI:1	{}
+0006 ( 401)		RELOP25	R0(B)[0..1]	<-	R5(C)[-128..255], CC:48	{}
+0007 ( 401)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 25
+		==> 24
+L25: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 401)		CONV37	R0(I)[48..255]	<-	R5(C)[48..255]	{}
+0001 ( 401)		RELOP26	R6(B)[0..1]	<-	R5(C)[48..255], CC:57	{}
+0002 ( 401)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 23
+		==> 24
+L24: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 406)		STOREG1		<-	V(20 'si' A)+1 , R1(CF)[0..2559]	{}
+0001 ( 409)		JUMP		<-		{}
+		==> 20
+L20: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 409)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:46	{}
+0001 ( 409)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 26
+		==> 27
+L26: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 411)		CONST	R0(C)[0..0]	<-	CI:0	{}
+0001 ( 416)		JUMP		<-		{}
+		==> 366
+L366: <= D-1: (2) Head P639 C:/Program Files/oscar64/include/stdio.c
+0000 ( 416)		LOADI1	R5(C)[-128..255]	<-	R3(P)+0	{}
+0001 ( 416)		LEAI	R3(P)+0	<-	R3(PF)+0, CI:1	{}
+0002 ( 413)		RELOP25	R1(B)[0..1]	<-	R5(C)[-128..255], CC:48	{}
+0003 ( 413)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 31
+		==> 30
+L31: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 413)		RELOP26	R1(B)[0..1]	<-	R5(C)[48..255], CC:57	{}
+0001 ( 413)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 29
+		==> 30
+L29: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 413)		CONV37	R1(I)[48..57]	<-	R5(CF)[48..57]	{}
+0001 ( 415)		CONV37	R0(I)[0..255]	<-	R0(CF)[0..2559]	{}
+0002 ( 415)		BINOP3	R0(I)[0..2550]	<-	R0(IF)[0..255], CI:10	{}
+0003 ( 415)		BINOP1	R0(I)[48..2607]	<-	R0(IF)[0..2550], R1(IF)[48..57]	{}
+0004 ( 415)		BINOP2	R0(I)[0..2559]	<-	R0(IF)[48..2607], CI:48	{}
+0005 ( 413)		JUMP		<-		{}
+		==> 366
+L30: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 418)		STOREG1		<-	V(20 'si' A)+2 , R0(CF)[0..2559]	{}
+0001 ( 421)		JUMP		<-		{}
+		==> 27
+L27: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 421)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:100	{}
+0001 ( 421)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 32
+		==> 36
+L32: <= D-1: (4)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 423)		STOREC1		<-	V(6 '')+0 , CB:1	{}
+0001 ( 421)		JUMP		<-		{}
+		==> 389
+L389: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 423)		STOREC2		<-	V(2 '')+0 , R4(P)	{}
+0001 ( 427)		LOADG2	R0(P)	<-	V(-1 'sstack')+5 	{}
+0002 ( 427)		LOADI2	R1(I)[-32768..65535]	<-	R0(P)+0	{}
+0003 ( 427)		STOREC2		<-	V(4 '')+0 , R1(IF)[-32768..65535]	{}
+0004 ( 427)		LEAI	R0(P)+0	<-	R0(PF)+0, CI:2	{}
+0005 ( 427)		STOREG2		<-	V(-1 'sstack')+5 , R0(PF)	{}
+0006 ( 427)		CONST	R0(P)[0..0]	<-	CG9(20:0 'si' A)	{S}
+0007 ( 427)		STOREC2		<-	V(0 '')+0 , R0(PF)+0 {V(20 'si' A)} [0..0]	{}
+0008 ( 427)		CALLN	R2(I)	<-	V(6 'nformi')+0 	{}
+0009 ( 425)		JUMP		<-		{}
+		==> 1
+L36: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 421)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:68	{}
+0001 ( 421)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 32
+		==> 35
+L35: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 421)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:105	{}
+0001 ( 421)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 32
+		==> 34
+L34: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 421)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:73	{}
+0001 ( 421)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 32
+		==> 33
+L33: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 425)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:117	{}
+0001 ( 425)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 37
+		==> 39
+L37: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 427)		STOREC1		<-	V(6 '')+0 , CB:0	{}
+0001 ( 425)		JUMP		<-		{}
+		==> 389
+L39: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 425)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:85	{}
+0001 ( 425)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 37
+		==> 38
+L38: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 421)		CONV37	R1(I)[0..255]	<-	R5(C)[0..]	{}
+0001 ( 429)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:120	{}
+0002 ( 429)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 40
+		==> 43
+L40: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 432)		STOREG2		<-	V(20 'si' A)+4 , CI:16	{}
+0001 ( 433)		STOREC1		<-	V(6 '')+0 , CB:0	{}
+0002 ( 431)		BINOP9	R1(I)[0..224]	<-	R1(IF)[0..255], CI:224	{}
+0003 ( 431)		BINOP8	R1(I)[0..255]	<-	R1(IF)[0..224], CI:1	{}
+0004 ( 431)		STOREG1		<-	V(20 'si' A)+3 , R1(CF)[0..255]	{}
+0005 ( 429)		JUMP		<-		{}
+		==> 389
+L43: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 429)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:88	{}
+0001 ( 429)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 40
+		==> 41
+L41: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 436)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:108	{}
+0001 ( 436)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 44
+		==> 46
+L44: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 438)		LOADG2	R0(P)	<-	V(-1 'sstack')+5 	{}
+0001 ( 440)		LEAI	R1(P)+0	<-	R0(P)+0, CI:4	{}
+0002 ( 440)		STOREG2		<-	V(-1 'sstack')+5 , R1(PF)	{}
+0003 ( 442)		LOADI1	R5(C)[-128..255]	<-	R3(P)+0	{}
+0004 ( 442)		LEAI	R3(P)+0	<-	R3(PF)+0, CI:1	{}
+0005 ( 438)		LOADI4	R0(L)	<-	R0(PF)+0	{}
+0006 ( 443)		RELOP19	R1(B)[0..1]	<-	R5(C)[-128..255], CC:100	{}
+0007 ( 443)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 47
+		==> 51
+L47: <= D-1: (4)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 445)		STOREC1		<-	V(8 '')+0 , CB:1	{}
+0001 ( 443)		JUMP		<-		{}
+		==> 390
+L390: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 445)		STOREC2		<-	V(2 '')+0 , R4(P)	{}
+0001 ( 445)		STOREC4		<-	V(4 '')+0 , R0(LF)	{}
+0002 ( 449)		CONST	R0(P)[0..0]	<-	CG9(20:0 'si' A)	{S}
+0003 ( 449)		STOREC2		<-	V(0 '')+0 , R0(PF)+0 {V(20 'si' A)} [0..0]	{}
+0004 ( 449)		CALLN	R2(I)	<-	V(7 'nforml')+0 	{}
+0005 ( 447)		JUMP		<-		{}
+		==> 1
+L51: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 443)		RELOP19	R1(B)[0..1]	<-	R5(C)[-128..255], CC:68	{}
+0001 ( 443)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 47
+		==> 50
+L50: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 443)		RELOP19	R1(B)[0..1]	<-	R5(C)[-128..255], CC:105	{}
+0001 ( 443)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 47
+		==> 49
+L49: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 443)		RELOP19	R1(B)[0..1]	<-	R5(C)[-128..255], CC:73	{}
+0001 ( 443)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 47
+		==> 48
+L48: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 447)		RELOP19	R1(B)[0..1]	<-	R5(C)[-128..255], CC:117	{}
+0001 ( 447)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 52
+		==> 54
+L52: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 449)		STOREC1		<-	V(8 '')+0 , CB:0	{}
+0001 ( 447)		JUMP		<-		{}
+		==> 390
+L54: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 447)		RELOP19	R1(B)[0..1]	<-	R5(C)[-128..255], CC:85	{}
+0001 ( 447)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 52
+		==> 53
+L53: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 443)		CONV37	R1(I)[0..255]	<-	R5(C)[-128..255]	{}
+0001 ( 451)		RELOP19	R6(B)[0..1]	<-	R5(C)[-128..255], CC:120	{}
+0002 ( 451)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 55
+		==> 57
+L55: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 454)		STOREG2		<-	V(20 'si' A)+4 , CI:16	{}
+0001 ( 455)		STOREC1		<-	V(8 '')+0 , CB:0	{}
+0002 ( 453)		BINOP9	R1(I)[0..224]	<-	R1(IF)[0..255], CI:224	{}
+0003 ( 453)		BINOP8	R1(I)[0..255]	<-	R1(IF)[0..224], CI:1	{}
+0004 ( 453)		STOREG1		<-	V(20 'si' A)+3 , R1(CF)[0..255]	{}
+0005 ( 451)		JUMP		<-		{}
+		==> 390
+L57: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 451)		RELOP19	R5(B)[0..1]	<-	R5(CF)[-128..255], CC:88	{}
+0001 ( 451)		BRANCH		<-	R5(BF)[0..1]	{}
+		==> 55
+		==> 1
+L46: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 436)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:76	{}
+0001 ( 436)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 44
+		==> 45
+L45: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 461)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:102	{}
+0001 ( 461)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 58
+		==> 67
+L58: <= D-1: (6)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 466)		STOREC2		<-	V(6 '')+0 , R4(P)	{}
+0001 ( 465)		BINOP9	R0(I)[0..224]	<-	R1(I)[0..255], CI:224	{}
+0002 ( 465)		BINOP8	R2(I)[0..255]	<-	R0(IF)[0..224], CI:1	{}
+0003 ( 465)		STOREG1		<-	V(20 'si' A)+3 , R2(C)[0..255]	{}
+0004 ( 465)		CONST	R0(P)[0..0]	<-	CG9(20:0 'si' A)	{S}
+0005 ( 466)		STOREC2		<-	V(4 '')+0 , R0(PF)+0 {V(20 'si' A)} [0..0]	{}
+0006 ( 466)		LOADG2	R5(P)	<-	V(-1 'sstack')+5 	{}
+0007 ( 466)		LOADI4	R0(F)	<-	R5(P)+0	{}
+0008 ( 466)		STOREC4		<-	V(8 '')+0 , R0(FF)	{}
+0009 ( 466)		BINOP2	R0(I)[-255..255]	<-	R1(IF)[0..255], R2(IF)[0..255]	{}
+000a ( 466)		BINOP1	R0(I)[-158..352]	<-	R0(IF)[-255..255], CI:97	{}
+000b ( 466)		STOREG1		<-	V(-1 'sstack')+0 , R0(CF)[-158..352]	{}
+000c ( 466)		CALLN	R2(I)	<-	V(8 'nformf')+0 	{}
+000d ( 468)		LEAI	R0(P)+0	<-	R5(PF)+0, CI:4	{}
+000e ( 468)		STOREG2		<-	V(-1 'sstack')+5 , R0(PF)	{}
+000f ( 460)		JUMP		<-		{}
+		==> 1
+L67: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 461)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:103	{}
+0001 ( 461)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 58
+		==> 66
+L66: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 461)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:101	{}
+0001 ( 461)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 58
+		==> 65
+L65: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 462)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:70	{}
+0001 ( 462)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 58
+		==> 64
+L64: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 462)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:71	{}
+0001 ( 462)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 58
+		==> 63
+L63: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 462)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:69	{}
+0001 ( 462)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 58
+		==> 59
+L59: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 471)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:115	{}
+0001 ( 471)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 68
+		==> 70
+L68: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 473)		LOADG2	R0(P)	<-	V(-1 'sstack')+5 	{}
+0001 ( 473)		LEAI	R1(P)+0	<-	R0(P)+0, CI:2	{}
+0002 ( 473)		STOREG2		<-	V(-1 'sstack')+5 , R1(PF)	{}
+0003 ( 473)		LOADI2	R0(I)[-32768..65535]	<-	R0(PF)+0	{}
+0004 ( 473)		CAST	R1(P)	<-	R0(IF)[-32768..65535]	{}
+0005 ( 475)		CONST	R7(C)[0..0]	<-	CI:0	{}
+0006 ( 476)		LOADG1	R5(C)[-128..255]	<-	V(20 'si' A)+1 	{}
+0007 ( 476)		BRANCH		<-	R5(C)[-128..255]	{}
+		==> 72
+		==> 71
+L72: <= D-1: (2) Head P638 C:/Program Files/oscar64/include/stdio.c
+0000 ( 478)		CONV37	R0(I)[0..255]	<-	R7(C)[0..]	{}
+0001 ( 478)		LEAI	R0(P)+0	<-	R1(P)+0, R0(IF)[0..255]	{}
+0002 ( 478)		LOADI1	R0(C)[-128..255]	<-	R0(PF)+0	{}
+0003 ( 478)		BRANCH		<-	R0(CF)[-128..255]	{}
+		==> 73
+		==> 71
+L73: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 479)		BINOP1	R7(C)[1..]	<-	R7(CF)[0..], CI:1	{}
+0001 ( 478)		JUMP		<-		{}
+		==> 72
+L71: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 482)		LOADG1	R6(B)[0..1]	<-	V(20 'si' A)+7 	{}
+0001 ( 482)		BRANCH		<-	R6(B)[0..1]	{}
+		==> 74
+		==> 126
+L74: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 491)		LOADG1	R0(B)[0..1]	<-	V(-1 'sstack')+7 	{S}
+0001 ( 491)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 77
+		==> 125
+L77: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 493)		BRANCH		<-	R2(C)[0..]	{}
+		==> 79
+		==> 378
+L79: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 496)		STOREC2		<-	V(1 '')+0 , R4(P)	{}
+0001 ( 493)		CONV37	R0(I)[0..255]	<-	R2(CF)[0..]	{}
+0002 ( 495)		LEAI	R0(P)+0	<-	R4(P)+0, R0(IF)[0..255]	{}
+0003 ( 495)		STOREI1		<-	R0(PF)+0, CC:0	{}
+0004 ( 496)		CALLN		<-	V(4 'puts')+0 	{}
+0005 ( 497)		CONST	R2(C)[0..0]	<-	CI:0	{}
+0006 ( 508)		JUMP		<-		{}
+		==> 378
+L378: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 499)		STOREC2		<-	V(1 '')+0 , R1(PF)	{}
+0001 ( 499)		CALLN		<-	V(4 'puts')+0 	{}
+0002 ( 508)		LOADG1	R0(B)[0..1]	<-	V(20 'si' A)+7 	{}
+0003 ( 508)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 379
+		==> 1
+L379: <= D-1: (3) Head P635 C:/Program Files/oscar64/include/stdio.c
+0000 ( 510)		LOADG1	R0(C)[-128..255]	<-	V(20 'si' A)+1 	{}
+0001 ( 510)		RELOP28	R0(B)[0..1]	<-	R7(C)[0..], R0(CF)[-128..255]	{}
+0002 ( 510)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 84
+		==> 1
+L84: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 512)		CONV37	R0(I)[0..255]	<-	R2(C)[0..]	{}
+0001 ( 512)		LOADG1	R1(C)[-128..255]	<-	V(20 'si' A)+0 	{}
+0002 ( 512)		LEAI	R0(P)+0	<-	R4(P)+0, R0(IF)[0..255]	{}
+0003 ( 512)		STOREI1		<-	R0(PF)+0, R1(CF)[-128..255]	{}
+0004 ( 512)		BINOP1	R2(C)[1..]	<-	R2(CF)[0..], CI:1	{}
+0005 ( 513)		BINOP1	R7(C)[1..255]	<-	R7(CF)[0..254], CI:1	{}
+0006 ( 510)		JUMP		<-		{}
+		==> 379
+L125: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 503)		LOADI1	R5(C)[-128..255]	<-	R1(P)+0	{}
+0001 ( 503)		BRANCH		<-	R5(C)[-128..255]	{}
+		==> 182
+		==> 78
+L182: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 503)		LEAI	R0(P)+0	<-	R1(PF)+0, CI:1	{}
+0001 ( 504)		JUMP		<-		{}
+		==> 82
+L82: <= D-1: (2) Head P636 C:/Program Files/oscar64/include/stdio.c
+0000 ( 504)		CONV37	R1(I)[0..255]	<-	R2(C)[0..]	{}
+0001 ( 504)		LEAI	R1(P)+0	<-	R4(P)+0, R1(IF)[0..255]	{}
+0002 ( 504)		STOREI1		<-	R1(PF)+0, R5(CF)[-128..255]	{}
+0003 ( 504)		BINOP1	R2(C)[1..]	<-	R2(CF)[0..], CI:1	{}
+0004 ( 503)		LOADI1	R5(C)[-128..255]	<-	R0(P)+0	{}
+0005 ( 503)		LEAI	R0(P)+0	<-	R0(PF)+0, CI:1	{}
+0006 ( 503)		BRANCH		<-	R5(C)[-128..255]	{}
+		==> 82
+		==> 78
+L78: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 508)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 379
+		==> 1
+L126: <= D-1: (2) Head P637 C:/Program Files/oscar64/include/stdio.c
+0000 ( 484)		RELOP28	R0(B)[0..1]	<-	R7(C)[0..], R5(CF)[-128..255]	{}
+0001 ( 484)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 76
+		==> 74
+L76: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 486)		CONV37	R0(I)[0..255]	<-	R2(C)[0..]	{}
+0001 ( 486)		LOADG1	R5(C)[-128..255]	<-	V(20 'si' A)+0 	{}
+0002 ( 486)		LEAI	R0(P)+0	<-	R4(P)+0, R0(IF)[0..255]	{}
+0003 ( 486)		STOREI1		<-	R0(PF)+0, R5(CF)[-128..255]	{}
+0004 ( 486)		BINOP1	R2(C)[1..]	<-	R2(CF)[0..], CI:1	{}
+0005 ( 487)		BINOP1	R7(C)[1..255]	<-	R7(CF)[0..254], CI:1	{}
+0006 ( 484)		LOADG1	R5(C)[-128..255]	<-	V(20 'si' A)+1 	{}
+0007 ( 484)		JUMP		<-		{}
+		==> 126
+L70: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 471)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:83	{}
+0001 ( 471)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 68
+		==> 69
+L69: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 517)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:99	{}
+0001 ( 517)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 85
+		==> 87
+L85: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 519)		LOADG2	R0(P)	<-	V(-1 'sstack')+5 	{}
+0001 ( 519)		LOADI2	R1(I)[-32768..65535]	<-	R0(P)+0	{}
+0002 ( 519)		STOREI1		<-	R4(P)+0, R1(CF)[-32768..65535]	{}
+0003 ( 519)		LEAI	R0(P)+0	<-	R0(PF)+0, CI:2	{}
+0004 ( 519)		STOREG2		<-	V(-1 'sstack')+5 , R0(PF)	{}
+0005 ( 517)		JUMP		<-		{}
+		==> 391
+L391: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 523)		CONST	R2(C)[1..1]	<-	CI:1	{}
+0001 ( 521)		JUMP		<-		{}
+		==> 1
+L87: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 517)		RELOP19	R0(B)[0..1]	<-	R5(C)[0..], CC:67	{}
+0001 ( 517)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 85
+		==> 86
+L86: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 521)		BRANCH		<-	R5(C)[0..]	{}
+		==> 88
+		==> 1
+L88: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 523)		STOREI1		<-	R4(P)+0, R5(CF)[0..]	{}
+0001 ( 521)		JUMP		<-		{}
+		==> 391
+L9: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 370)		LEAI	R4(P)+0	<-	R4(PF)+0, R0(IF)[0..255]	{}
+0001 ( 362)		JUMP		<-		{}
+		==> 7
+L5: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 528)		CONV37	R0(I)[0..255]	<-	R2(C)	{}
+0001 ( 528)		LEAI	R0(P)+0	<-	R4(P)+0, R0(IF)[0..255]	{}
+0002 ( 528)		STOREI1		<-	R0(PF)+0, R1(CF)[-128..255]	{}
+0003 ( 358)		LEAI	R3(P)+0	<-	R3(PF)+0, CI:1	{}
+0004 ( 528)		BINOP1	R2(C)	<-	R2(CF), CI:1	{}
+0005 ( 529)		RELOP25	R0(B)[0..1]	<-	R2(C), CC:40	{}
+0006 ( 529)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 89
+		==> 1
+L89: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 529)		CONV37	R0(I)[40..255]	<-	R2(CF)[40..255]	{}
+0001 ( 538)		CONST	R2(C)[0..0]	<-	CI:0	{}
+0002 ( 531)		LOADG1	R1(B)[0..1]	<-	V(-1 'sstack')+7 	{S}
+0003 ( 531)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 90
+		==> 91
+L90: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 534)		STOREC2		<-	V(1 '')+0 , R4(P)	{}
+0001 ( 533)		LEAI	R0(P)+0	<-	R4(P)+0, R0(IF)[40..255]	{}
+0002 ( 533)		STOREI1		<-	R0(PF)+0, CC:0	{}
+0003 ( 534)		CALLN		<-	V(4 'puts')+0 	{}
+0004 ( 529)		JUMP		<-		{}
+		==> 1
+L91: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 537)		LEAI	R4(P)+0	<-	R4(PF)+0, R0(IF)[40..255]	{}
+0001 ( 529)		JUMP		<-		{}
+		==> 1
+L3: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 542)		CONV37	R0(I)[0..255]	<-	R2(C)	{}
+0001 ( 542)		LEAI	R0(P)+0	<-	R4(P)+0, R0(IF)[0..255]	{}
+0002 ( 542)		STOREI1		<-	R0(P)+0, CC:0	{}
+0003 ( 543)		BRANCH		<-	R2(CF)	{}
+		==> 92
+		==> 93
+L92: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 545)		LOADG1	R1(B)[0..1]	<-	V(-1 'sstack')+7 	{S}
+0001 ( 545)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 94
+		==> 95
+L94: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 546)		STOREC2		<-	V(1 '')+0 , R4(P)	{}
+0001 ( 546)		CALLN		<-	V(4 'puts')+0 	{}
+0002 ( 551)		RETV		<-	R4(PF)	{}
+L95: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 551)		RETV		<-	R0(PF)	{}
+L93: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 551)		RETV		<-	R4(PF)	{}
+--------------------------------------------------------------------
+puts: C:/Program Files/oscar64/include/stdio.h:12
+$00 R0(P), $00 R1(P), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  18)		JUMP		<-		{}
+		==> 1
+L1: <= D-1: (2) Head P42 C:/Program Files/oscar64/include/stdio.c
+0000 (  18)		LOADZ2	R0(P)	<-	V(1 '')+0 	{}
+0001 (  18)		LEAI	R1(P)+0	<-	R0(P)+0, CI:1	{}
+0002 (  18)		STOREZ2		<-	V(1 '')+0 , R1(PF)	{}
+0003 (  18)		LOADI1	R0(C)[-128..255]	<-	R0(PF)+0	{}
+0004 (  18)		BRANCH		<-	R0(C)[-128..255]	{}
+		==> 2
+		==> 3
+L2: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  19)		STOREC1		<-	V(0 '')+0 , R0(CF)[-128..255]	{}
+0001 (  19)		CALLN		<-	V(5 'putpch')+0 	{}
+0002 (  18)		JUMP		<-		{}
+		==> 1
+L3: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  20)		RET		<-		{}
+--------------------------------------------------------------------
+putpch: C:/Program Files/oscar64/include/conio.h:69
+$00 R0(I), $01 R1(C), $00 R2(C), $00 R3(B), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 204)		LOADG1	R1(C)[0..3]	<-	V(6 'giocharmap')+0 	{}
+0001 ( 204)		RELOP25	R0(B)[0..1]	<-	R1(C)[0..3], CC:1	{}
+0002 ( 204)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 1
+		==> 3
+L1: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 206)		LOADZ1	R2(C)[-128..255]	<-	V(0 '')+0 	{}
+0001 ( 206)		RELOP19	R0(B)[0..1]	<-	R2(C)[-128..255], CC:10	{}
+0002 ( 206)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 4
+		==> 5
+L4: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 207)		CONST	R0(I)[13..13]	<-	CI:13	{S}
+0001 ( 239)		JUMP		<-		{}
+		==> 55
+L55: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 193)		JSR		<-	R0(CF)[0..95], V(-1 '')+0 	{V}
+0001 ( 239)		JUMP		<-		{}
+		==> 13
+L13: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 214)		RET		<-		{}
+L5: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 208)		RELOP19	R0(B)[0..1]	<-	R2(C)[-128..255], CC:9	{}
+0001 ( 208)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 7
+		==> 8
+L7: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 413)		LOADA1	R0(C)[-128..255]	<-	V(-1 '')+211 	{V}
+0001 ( 210)		CONV37	R0(I)[0..255]	<-	R0(CF)[-128..255]	{}
+0002 ( 210)		BINOP9	R0(I)[0..3]	<-	R0(IF)[0..255], CI:3	{}
+0003 ( 212)		CONST	R1(C)[32..32]	<-	CI:32	{IS}
+0004 ( 193)		JUMP		<-		{}
+		==> 12
+L12: <= D-1: (2) Head P103 C:/Program Files/oscar64/include/conio.c
+0000 ( 193)		JSR		<-	R1(C)[32..32], V(-1 '')+0 	{V}
+0001 ( 213)		BINOP1	R0(C)[1..4]	<-	R0(CF)[0..3], CI:1	{}
+0002 ( 213)		RELOP28	R2(B)[0..1]	<-	R0(C)[1..4], CC:4	{}
+0003 ( 213)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 12
+		==> 13
+L8: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 216)		RELOP25	R0(B)[0..1]	<-	R1(C)[1..3], CC:2	{}
+0001 ( 216)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 16
+		==> 3
+L16: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 218)		RELOP25	R0(B)[0..1]	<-	R2(C)[-128..255], CC:65	{}
+0001 ( 218)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 22
+		==> 3
+L22: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 218)		RELOP28	R0(B)[0..1]	<-	R2(C)[65..], CC:123	{}
+0001 ( 218)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 19
+		==> 3
+L19: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 206)		CONV37	R0(I)[65..122]	<-	R2(C)[65..122]	{}
+0001 ( 220)		RELOP25	R3(B)[0..1]	<-	R2(C)[65..122], CC:97	{}
+0002 ( 220)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 23
+		==> 26
+L23: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 227)		BINOP10	R0(I)[0..127]	<-	R0(IF)[65..122], CI:32	{}
+0001 ( 227)		STOREZ1		<-	V(0 '')+0 , R0(C)[0..127]	{}
+0002 ( 230)		RELOP19	R1(B)[0..1]	<-	R1(CF)[2..3], CC:2	{}
+0003 ( 230)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 27
+		==> 3
+L27: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 231)		BINOP9	R0(C)[0..95]	<-	R0(CF)[0..127], CC:95	{}
+0001 ( 239)		JUMP		<-		{}
+		==> 55
+L3: <= D-1: (6)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 193)		JSR		<-	V(0 '')+0 , V(-1 '')+0 	{V}
+0001 ( 239)		JUMP		<-		{}
+		==> 13
+L26: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/conio.c
+0000 ( 220)		RELOP28	R2(B)[0..1]	<-	R2(CF)[65..96], CC:91	{}
+0001 ( 220)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 23
+		==> 3
+--------------------------------------------------------------------
+nformi: C:/Program Files/oscar64/include/stdio.c:79
+$00 R0(I), $00 R1(P), $00 R2(I), $00 R3(I), $00 R4(I), $02 R5(B), $03 R6(C), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  84)		CONST	R5(B)[0..0]	<-	CI:0	{}
+0001 (  83)		LOADZ2	R0(I)[-32768..65535]	<-	V(4 '')+0 	{}
+0002 (  86)		LOADZ1	R1(B)[0..1]	<-	V(6 '')+0 	{S}
+0003 (  86)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 4
+		==> 42
+L4: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  86)		RELOP24	R1(B)[0..1]	<-	R0(I)[-32768..65535], CI:0	{S}
+0001 (  86)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 1
+		==> 42
+L1: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  89)		UNOP11	R0(I)[1..32768]	<-	R0(IF)[-32768..-1]	{}
+0001 (  88)		CONST	R5(B)[1..1]	<-	CI:1	{}
+0002 (  93)		JUMP		<-		{}
+		==> 42
+L42: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  92)		CONST	R6(C)[16..16]	<-	CI:16	{}
+0001 (  93)		RELOP27	R1(B)[0..1]	<-	R0(I)[-32768..65535], CI:0	{}
+0002 (  93)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 58
+		==> 7
+L58: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  95)		LOADZ2	R1(P)	<-	V(0 '')+0 	{IS}
+0001 (  95)		LOADI2	R2(I)[-32768..65535]	<-	R1(P)+4	{I}
+0002 (  98)		JUMP		<-		{}
+		==> 6
+L6: <= D-1: (2) Head P445 C:/Program Files/oscar64/include/stdio.c
+0000 (  98)		BINOP4	R3(I)[0..]	<-	R0(I)[1..], R2(I)[-32768..65535]	{}
+0001 (  95)		BINOP6	R0(I)[0..65534]	<-	R0(IF)[1..], R2(I)[-32768..65535]	{}
+0002 (  96)		RELOP21	R4(B)[0..1]	<-	R0(I)[0..65534], CI:10	{}
+0003 (  96)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 130
+		==> 131
+L130: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  96)		LOADI1	R4(C)[-128..255]	<-	R1(P)+3	{}
+0001 (  96)		CONV37	R4(I)[0..255]	<-	R4(CF)[-128..255]	{}
+0002 (  96)		BINOP2	R4(I)[-10..245]	<-	R4(IF)[0..255], CI:10	{}
+0003 (  96)		JUMP		<-		{}
+		==> 132
+L132: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  96)		BINOP1	R0(I)[-10..33012]	<-	R4(IF)[-10..245], R0(IF)[0..32767]	{}
+0001 (  97)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0002 (  97)		CONV37	R4(I)[0..15]	<-	R6(C)[0..15]	{}
+0003 (  97)		LEAG	R4(P)[0..15]	<-	V(13 'buffer' A)+0 , R4(IF)[0..15]	{}
+0004 (  97)		STOREI1		<-	R4(PF)+0 {V(13 'buffer' A)} [0..15], R0(CF)[-10..33012]	{}
+0005 (  98)		MOVE	R0(I)[0..]	<-	R3(IF)[0..]	{}
+0006 (  93)		RELOP27	R3(B)[0..1]	<-	R0(I)[0..], CI:0	{}
+0007 (  93)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 6
+		==> 7
+L7: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 101)		LOADZ2	R0(P)	<-	V(0 '')+0 	{S}
+0001 ( 101)		LOADI1	R1(C)[-128..255]	<-	R0(P)+2	{}
+0002 ( 101)		RELOP20	R2(B)[0..1]	<-	R1(C)[-128..255], CC:255	{}
+0003 ( 101)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 133
+		==> 134
+L133: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 101)		CONV37	R1(I)[0..255]	<-	R1(CF)[-128..255]	{}
+0001 ( 101)		BINOP2	R1(I)[-239..16]	<-	CI:16, R1(IF)[0..255]	{}
+0002 ( 101)		JUMP		<-		{}
+		==> 135
+L135: <= D-1: (3) Head P444 C:/Program Files/oscar64/include/stdio.c
+0000 ( 103)		RELOP27	R2(B)[0..1]	<-	R6(C)[0..16], R1(C)[-239..16]	{}
+0001 ( 103)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 9
+		==> 10
+L9: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 104)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 104)		CONV37	R2(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 104)		LEAG	R2(P)[0..15]	<-	V(13 'buffer' A)+0 , R2(IF)[0..15]	{}
+0003 ( 104)		STOREI1		<-	R2(PF)+0 {V(13 'buffer' A)} [0..15], CC:48	{}
+0004 ( 103)		JUMP		<-		{}
+		==> 135
+L10: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 106)		LOADI1	R1(B)[0..1]	<-	R0(P)+8	{}
+0001 ( 106)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 14
+		==> 13
+L14: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 106)		LOADI2	R1(I)[-32768..65535]	<-	R0(P)+4	{}
+0001 ( 106)		RELOP19	R1(B)[0..1]	<-	R1(IF)[-32768..65535], CI:16	{}
+0002 ( 106)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 11
+		==> 13
+L11: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 108)		LOADI1	R1(C)[-128..255]	<-	R0(P)+3	{}
+0001 ( 108)		CONV37	R1(I)[0..255]	<-	R1(CF)[-128..255]	{}
+0002 ( 108)		BINOP1	R1(I)[23..278]	<-	R1(IF)[0..255], CI:23	{}
+0003 ( 108)		CONV37	R2(I)[2..16]	<-	R6(C)[2..16]	{}
+0004 ( 108)		LEAG	R2(P)[1..15]	<-	V(13 'buffer' A)+-1 , R2(IF)[2..16]	{}
+0005 ( 108)		STOREI1		<-	R2(PF)+0 {V(13 'buffer' A)} [1..15], R1(CF)[23..278]	{}
+0006 ( 109)		BINOP1	R6(C)[0..14]	<-	R6(CF)[2..16], CI:-2	{}
+0007 ( 109)		CONV37	R1(I)[0..14]	<-	R6(C)[0..14]	{}
+0008 ( 109)		LEAG	R1(P)[0..14]	<-	V(13 'buffer' A)+0 , R1(IF)[0..14]	{}
+0009 ( 109)		STOREI1		<-	R1(PF)+0 {V(13 'buffer' A)} [0..14], CC:48	{}
+000a ( 112)		JUMP		<-		{}
+		==> 13
+L13: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 117)		CONST	R4(C)[0..0]	<-	CI:0	{}
+0001 ( 112)		BRANCH		<-	R5(BF)[0..1]	{}
+		==> 15
+		==> 16
+L15: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 113)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 113)		CONV37	R1(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 113)		LEAG	R1(P)[0..15]	<-	V(13 'buffer' A)+0 , R1(IF)[0..15]	{}
+0003 ( 113)		STOREI1		<-	R1(PF)+0 {V(13 'buffer' A)} [0..15], CC:45	{}
+0004 ( 118)		JUMP		<-		{}
+		==> 246
+L246: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 118)		LOADI1	R1(B)[0..1]	<-	R0(P)+7	{}
+0001 ( 118)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 38
+		==> 30
+L38: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 120)		RELOP28	R1(B)[0..1]	<-	R6(C)[0..16], CC:16	{}
+0001 ( 120)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 54
+		==> 27
+L54: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 121)		LOADZ2	R1(P)	<-	V(2 '')+0 	{IS}
+0001 ( 121)		JUMP		<-		{}
+		==> 25
+L25: <= D-1: (2) Head P441 C:/Program Files/oscar64/include/stdio.c
+0000 ( 121)		CONV37	R2(I)[0..255]	<-	R4(C)[0..]	{}
+0001 ( 121)		CONV37	R3(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 121)		LEAG	R3(P)[0..15]	<-	V(13 'buffer' A)+0 , R3(IF)[0..15]	{}
+0003 ( 121)		LOADI1	R3(C)[-128..255]	<-	R3(PF)+0 {V(13 'buffer' A)} [0..15]	{}
+0004 ( 121)		LEAI	R2(P)+0	<-	R1(P)+0, R2(IF)[0..255]	{}
+0005 ( 121)		STOREI1		<-	R2(PF)+0, R3(CF)[-128..255]	{}
+0006 ( 121)		BINOP1	R4(C)[1..]	<-	R4(CF)[0..], CI:1	{}
+0007 ( 121)		BINOP1	R6(C)[1..16]	<-	R6(CF)[0..15], CI:1	{}
+0008 ( 120)		RELOP28	R2(B)[0..1]	<-	R6(C)[1..16], CC:16	{}
+0009 ( 120)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 25
+		==> 27
+L27: <= D-1: (3) Head P440 C:/Program Files/oscar64/include/stdio.c
+0000 ( 122)		LOADI1	R1(C)[-128..255]	<-	R0(P)+1	{}
+0001 ( 122)		RELOP28	R1(B)[0..1]	<-	R4(C)[0..], R1(CF)[-128..255]	{}
+0002 ( 122)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 28
+		==> 23
+L28: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 122)		CONV37	R1(I)[0..254]	<-	R4(C)[0..254]	{}
+0001 ( 123)		LOADZ2	R2(P)	<-	V(2 '')+0 	{S}
+0002 ( 123)		LEAI	R2(P)+0	<-	R2(PF)+0, R1(IF)[0..254]	{}
+0003 ( 123)		LOADI1	R1(C)[-128..255]	<-	R0(P)+0	{}
+0004 ( 123)		STOREI1		<-	R2(PF)+0, R1(CF)[-128..255]	{}
+0005 ( 123)		BINOP1	R4(C)[1..255]	<-	R4(CF)[0..254], CI:1	{}
+0006 ( 122)		JUMP		<-		{}
+		==> 27
+L23: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 133)		CONV37	R0(I)[0..255]	<-	R4(CF)[0..]	{}
+0001 ( 133)		RETV		<-	R0(IF)[0..255]	{}
+L30: <= D-1: (2) Head P443 C:/Program Files/oscar64/include/stdio.c
+0000 ( 127)		CONV37	R2(I)[0..16]	<-	R6(C)[0..16]	{}
+0001 ( 127)		LOADI1	R1(C)[-128..255]	<-	R0(P)+1	{}
+0002 ( 127)		CONV37	R1(I)[0..255]	<-	R1(CF)[-128..255]	{}
+0003 ( 127)		BINOP1	R1(I)[0..271]	<-	R1(IF)[0..255], R2(IF)[0..16]	{}
+0004 ( 127)		RELOP27	R1(B)[0..1]	<-	R1(IF)[0..271], CI:16	{}
+0005 ( 127)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 31
+		==> 39
+L31: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 128)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 128)		CONV37	R1(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 128)		LOADI1	R2(C)[-128..255]	<-	R0(P)+0	{}
+0003 ( 128)		LEAG	R1(P)[0..15]	<-	V(13 'buffer' A)+0 , R1(IF)[0..15]	{}
+0004 ( 128)		STOREI1		<-	R1(PF)+0 {V(13 'buffer' A)} [0..15], R2(CF)[-128..255]	{}
+0005 ( 127)		JUMP		<-		{}
+		==> 30
+L39: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 129)		RELOP28	R0(B)[0..1]	<-	R6(C)[0..16], CC:16	{}
+0001 ( 129)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 55
+		==> 23
+L55: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 130)		LOADZ2	R0(P)	<-	V(2 '')+0 	{IS}
+0001 ( 130)		JUMP		<-		{}
+		==> 34
+L34: <= D-1: (2) Head P442 C:/Program Files/oscar64/include/stdio.c
+0000 ( 130)		CONV37	R1(I)[0..255]	<-	R4(C)[0..]	{}
+0001 ( 130)		CONV37	R2(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 130)		LEAG	R2(P)[0..15]	<-	V(13 'buffer' A)+0 , R2(IF)[0..15]	{}
+0003 ( 130)		LOADI1	R2(C)[-128..255]	<-	R2(PF)+0 {V(13 'buffer' A)} [0..15]	{}
+0004 ( 130)		LEAI	R1(P)+0	<-	R0(P)+0, R1(IF)[0..255]	{}
+0005 ( 130)		STOREI1		<-	R1(PF)+0, R2(CF)[-128..255]	{}
+0006 ( 130)		BINOP1	R4(C)[1..]	<-	R4(CF)[0..], CI:1	{}
+0007 ( 130)		BINOP1	R6(C)[1..16]	<-	R6(CF)[0..15], CI:1	{}
+0008 ( 129)		RELOP28	R1(B)[0..1]	<-	R6(C)[1..16], CC:16	{}
+0009 ( 129)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 34
+		==> 23
+L16: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 114)		LOADI1	R1(B)[0..1]	<-	R0(P)+6	{}
+0001 ( 114)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 18
+		==> 246
+L18: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 115)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 115)		CONV37	R1(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 115)		LEAG	R1(P)[0..15]	<-	V(13 'buffer' A)+0 , R1(IF)[0..15]	{}
+0003 ( 115)		STOREI1		<-	R1(PF)+0 {V(13 'buffer' A)} [0..15], CC:43	{}
+0004 ( 118)		JUMP		<-		{}
+		==> 246
+L134: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 101)		CONST	R1(I)[15..15]	<-	CI:15	{}
+0001 ( 101)		JUMP		<-		{}
+		==> 135
+L131: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 (  96)		CONST	R4(I)[48..48]	<-	CI:48	{}
+0001 (  96)		JUMP		<-		{}
+		==> 132
+--------------------------------------------------------------------
+nforml: C:/Program Files/oscar64/include/stdio.c:136
+$00 R0(L), $00 R1(L), $00 R2(L), $00 R3(P), $00 R4(I), $02 R5(B), $03 R6(C), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 141)		CONST	R5(B)[0..0]	<-	CI:0	{}
+0001 ( 140)		LOADZ4	R0(L)	<-	V(4 '')+0 	{}
+0002 ( 143)		LOADZ1	R1(B)[0..1]	<-	V(8 '')+0 	{S}
+0003 ( 143)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 4
+		==> 42
+L4: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 143)		RELOP24	R1(B)[0..1]	<-	R0(L), CL:0	{S}
+0001 ( 143)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 1
+		==> 42
+L1: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 146)		UNOP11	R0(L)[1..?]	<-	R0(LF)[?..-1]	{}
+0001 ( 145)		CONST	R5(B)[1..1]	<-	CI:1	{}
+0002 ( 151)		JUMP		<-		{}
+		==> 42
+L42: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 149)		CONST	R6(C)[16..16]	<-	CI:16	{}
+0001 ( 151)		RELOP27	R1(B)[0..1]	<-	R0(L), CL:0	{}
+0002 ( 151)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 58
+		==> 7
+L58: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 153)		LOADZ2	R3(P)	<-	V(0 '')+0 	{IS}
+0001 ( 153)		LOADI2	R1(I)[-32768..65535]	<-	R3(P)+4	{I}
+0002 ( 153)		CONV39	R1(L)[0..65535]	<-	R1(IF)[-32768..65535]	{I}
+0003 ( 156)		JUMP		<-		{}
+		==> 6
+L6: <= D-1: (2) Head P445 C:/Program Files/oscar64/include/stdio.c
+0000 ( 156)		BINOP4	R2(L)[0..?]	<-	R0(L)[1..?], R1(L)[0..65535]	{}
+0001 ( 153)		BINOP6	R0(L)[0..65534]	<-	R0(LF)[1..?], R1(L)[0..65535]	{}
+0002 ( 154)		RELOP21	R4(B)[0..1]	<-	R0(I)[0..65534], CI:10	{}
+0003 ( 154)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 130
+		==> 131
+L130: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 154)		LOADI1	R4(C)[-128..255]	<-	R3(P)+3	{}
+0001 ( 154)		CONV37	R4(I)[0..255]	<-	R4(CF)[-128..255]	{}
+0002 ( 154)		BINOP2	R4(I)[-10..245]	<-	R4(IF)[0..255], CI:10	{}
+0003 ( 154)		JUMP		<-		{}
+		==> 132
+L132: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 154)		BINOP1	R0(I)[-10..33012]	<-	R4(IF)[-10..245], R0(IF)[0..32767]	{}
+0001 ( 155)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0002 ( 155)		CONV37	R4(I)[0..15]	<-	R6(C)[0..15]	{}
+0003 ( 155)		LEAG	R4(P)[0..15]	<-	V(15 'buffer' A)+0 , R4(IF)[0..15]	{}
+0004 ( 155)		STOREI1		<-	R4(PF)+0 {V(15 'buffer' A)} [0..15], R0(CF)[-10..33012]	{}
+0005 ( 156)		MOVE	R0(L)[0..?]	<-	R2(LF)[0..?]	{}
+0006 ( 151)		RELOP27	R2(B)[0..1]	<-	R0(L)[0..?], CL:0	{}
+0007 ( 151)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 6
+		==> 7
+L7: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 159)		LOADZ2	R0(P)	<-	V(0 '')+0 	{S}
+0001 ( 159)		LOADI1	R1(C)[-128..255]	<-	R0(P)+2	{}
+0002 ( 159)		RELOP20	R2(B)[0..1]	<-	R1(C)[-128..255], CC:255	{}
+0003 ( 159)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 133
+		==> 134
+L133: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 159)		CONV37	R1(I)[0..255]	<-	R1(CF)[-128..255]	{}
+0001 ( 159)		BINOP2	R1(I)[-239..16]	<-	CI:16, R1(IF)[0..255]	{}
+0002 ( 159)		JUMP		<-		{}
+		==> 135
+L135: <= D-1: (3) Head P444 C:/Program Files/oscar64/include/stdio.c
+0000 ( 161)		RELOP27	R2(B)[0..1]	<-	R6(C)[0..16], R1(C)[-239..16]	{}
+0001 ( 161)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 9
+		==> 10
+L9: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 162)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 162)		CONV37	R2(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 162)		LEAG	R2(P)[0..15]	<-	V(15 'buffer' A)+0 , R2(IF)[0..15]	{}
+0003 ( 162)		STOREI1		<-	R2(PF)+0 {V(15 'buffer' A)} [0..15], CC:48	{}
+0004 ( 161)		JUMP		<-		{}
+		==> 135
+L10: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 164)		LOADI1	R1(B)[0..1]	<-	R0(P)+8	{}
+0001 ( 164)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 14
+		==> 13
+L14: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 164)		LOADI2	R1(I)[-32768..65535]	<-	R0(P)+4	{}
+0001 ( 164)		RELOP19	R1(B)[0..1]	<-	R1(IF)[-32768..65535], CI:16	{}
+0002 ( 164)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 11
+		==> 13
+L11: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 166)		LOADI1	R1(C)[-128..255]	<-	R0(P)+3	{}
+0001 ( 166)		CONV37	R1(I)[0..255]	<-	R1(CF)[-128..255]	{}
+0002 ( 166)		BINOP1	R1(I)[23..278]	<-	R1(IF)[0..255], CI:23	{}
+0003 ( 166)		CONV37	R2(I)[2..16]	<-	R6(C)[2..16]	{}
+0004 ( 166)		LEAG	R2(P)[1..15]	<-	V(15 'buffer' A)+-1 , R2(IF)[2..16]	{}
+0005 ( 166)		STOREI1		<-	R2(PF)+0 {V(15 'buffer' A)} [1..15], R1(CF)[23..278]	{}
+0006 ( 167)		BINOP1	R6(C)[0..14]	<-	R6(CF)[2..16], CI:-2	{}
+0007 ( 167)		CONV37	R1(I)[0..14]	<-	R6(C)[0..14]	{}
+0008 ( 167)		LEAG	R1(P)[0..14]	<-	V(15 'buffer' A)+0 , R1(IF)[0..14]	{}
+0009 ( 167)		STOREI1		<-	R1(PF)+0 {V(15 'buffer' A)} [0..14], CC:48	{}
+000a ( 170)		JUMP		<-		{}
+		==> 13
+L13: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 175)		CONST	R4(C)[0..0]	<-	CI:0	{}
+0001 ( 170)		BRANCH		<-	R5(BF)[0..1]	{}
+		==> 15
+		==> 16
+L15: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 171)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 171)		CONV37	R1(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 171)		LEAG	R1(P)[0..15]	<-	V(15 'buffer' A)+0 , R1(IF)[0..15]	{}
+0003 ( 171)		STOREI1		<-	R1(PF)+0 {V(15 'buffer' A)} [0..15], CC:45	{}
+0004 ( 176)		JUMP		<-		{}
+		==> 246
+L246: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 176)		LOADI1	R1(B)[0..1]	<-	R0(P)+7	{}
+0001 ( 176)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 38
+		==> 30
+L38: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 178)		RELOP28	R1(B)[0..1]	<-	R6(C)[0..16], CC:16	{}
+0001 ( 178)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 54
+		==> 27
+L54: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 179)		LOADZ2	R1(P)	<-	V(2 '')+0 	{IS}
+0001 ( 179)		JUMP		<-		{}
+		==> 25
+L25: <= D-1: (2) Head P441 C:/Program Files/oscar64/include/stdio.c
+0000 ( 179)		CONV37	R2(I)[0..255]	<-	R4(C)[0..]	{}
+0001 ( 179)		CONV37	R3(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 179)		LEAG	R3(P)[0..15]	<-	V(15 'buffer' A)+0 , R3(IF)[0..15]	{}
+0003 ( 179)		LOADI1	R3(C)[-128..255]	<-	R3(PF)+0 {V(15 'buffer' A)} [0..15]	{}
+0004 ( 179)		LEAI	R2(P)+0	<-	R1(P)+0, R2(IF)[0..255]	{}
+0005 ( 179)		STOREI1		<-	R2(PF)+0, R3(CF)[-128..255]	{}
+0006 ( 179)		BINOP1	R4(C)[1..]	<-	R4(CF)[0..], CI:1	{}
+0007 ( 179)		BINOP1	R6(C)[1..16]	<-	R6(CF)[0..15], CI:1	{}
+0008 ( 178)		RELOP28	R2(B)[0..1]	<-	R6(C)[1..16], CC:16	{}
+0009 ( 178)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 25
+		==> 27
+L27: <= D-1: (3) Head P440 C:/Program Files/oscar64/include/stdio.c
+0000 ( 180)		LOADI1	R1(C)[-128..255]	<-	R0(P)+1	{}
+0001 ( 180)		RELOP28	R1(B)[0..1]	<-	R4(C)[0..], R1(CF)[-128..255]	{}
+0002 ( 180)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 28
+		==> 23
+L28: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 180)		CONV37	R1(I)[0..254]	<-	R4(C)[0..254]	{}
+0001 ( 181)		LOADZ2	R2(P)	<-	V(2 '')+0 	{S}
+0002 ( 181)		LEAI	R2(P)+0	<-	R2(PF)+0, R1(IF)[0..254]	{}
+0003 ( 181)		LOADI1	R1(C)[-128..255]	<-	R0(P)+0	{}
+0004 ( 181)		STOREI1		<-	R2(PF)+0, R1(CF)[-128..255]	{}
+0005 ( 181)		BINOP1	R4(C)[1..255]	<-	R4(CF)[0..254], CI:1	{}
+0006 ( 180)		JUMP		<-		{}
+		==> 27
+L23: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 191)		CONV37	R0(I)[0..255]	<-	R4(CF)[0..]	{}
+0001 ( 191)		RETV		<-	R0(IF)[0..255]	{}
+L30: <= D-1: (2) Head P443 C:/Program Files/oscar64/include/stdio.c
+0000 ( 185)		CONV37	R2(I)[0..16]	<-	R6(C)[0..16]	{}
+0001 ( 185)		LOADI1	R1(C)[-128..255]	<-	R0(P)+1	{}
+0002 ( 185)		CONV37	R1(I)[0..255]	<-	R1(CF)[-128..255]	{}
+0003 ( 185)		BINOP1	R1(I)[0..271]	<-	R1(IF)[0..255], R2(IF)[0..16]	{}
+0004 ( 185)		RELOP27	R1(B)[0..1]	<-	R1(IF)[0..271], CI:16	{}
+0005 ( 185)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 31
+		==> 39
+L31: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 186)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 186)		CONV37	R1(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 186)		LOADI1	R2(C)[-128..255]	<-	R0(P)+0	{}
+0003 ( 186)		LEAG	R1(P)[0..15]	<-	V(15 'buffer' A)+0 , R1(IF)[0..15]	{}
+0004 ( 186)		STOREI1		<-	R1(PF)+0 {V(15 'buffer' A)} [0..15], R2(CF)[-128..255]	{}
+0005 ( 185)		JUMP		<-		{}
+		==> 30
+L39: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 187)		RELOP28	R0(B)[0..1]	<-	R6(C)[0..16], CC:16	{}
+0001 ( 187)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 55
+		==> 23
+L55: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 188)		LOADZ2	R0(P)	<-	V(2 '')+0 	{IS}
+0001 ( 188)		JUMP		<-		{}
+		==> 34
+L34: <= D-1: (2) Head P442 C:/Program Files/oscar64/include/stdio.c
+0000 ( 188)		CONV37	R1(I)[0..255]	<-	R4(C)[0..]	{}
+0001 ( 188)		CONV37	R2(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 188)		LEAG	R2(P)[0..15]	<-	V(15 'buffer' A)+0 , R2(IF)[0..15]	{}
+0003 ( 188)		LOADI1	R2(C)[-128..255]	<-	R2(PF)+0 {V(15 'buffer' A)} [0..15]	{}
+0004 ( 188)		LEAI	R1(P)+0	<-	R0(P)+0, R1(IF)[0..255]	{}
+0005 ( 188)		STOREI1		<-	R1(PF)+0, R2(CF)[-128..255]	{}
+0006 ( 188)		BINOP1	R4(C)[1..]	<-	R4(CF)[0..], CI:1	{}
+0007 ( 188)		BINOP1	R6(C)[1..16]	<-	R6(CF)[0..15], CI:1	{}
+0008 ( 187)		RELOP28	R1(B)[0..1]	<-	R6(C)[1..16], CC:16	{}
+0009 ( 187)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 34
+		==> 23
+L16: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 172)		LOADI1	R1(B)[0..1]	<-	R0(P)+6	{}
+0001 ( 172)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 18
+		==> 246
+L18: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 173)		BINOP1	R6(C)[0..15]	<-	R6(CF)[1..16], CI:-1	{}
+0001 ( 173)		CONV37	R1(I)[0..15]	<-	R6(C)[0..15]	{}
+0002 ( 173)		LEAG	R1(P)[0..15]	<-	V(15 'buffer' A)+0 , R1(IF)[0..15]	{}
+0003 ( 173)		STOREI1		<-	R1(PF)+0 {V(15 'buffer' A)} [0..15], CC:43	{}
+0004 ( 176)		JUMP		<-		{}
+		==> 246
+L134: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 159)		CONST	R1(I)[15..15]	<-	CI:15	{}
+0001 ( 159)		JUMP		<-		{}
+		==> 135
+L131: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 154)		CONST	R4(I)[48..48]	<-	CI:48	{}
+0001 ( 154)		JUMP		<-		{}
+		==> 132
+--------------------------------------------------------------------
+nformf: C:/Program Files/oscar64/include/stdio.c:198
+$00 R0(F), $04 R1(F), $08 R2(P), $0a R3(I), $0c R4(I), $0e R5(I), $0f R6(P), $10 R7(I), $00 R8(P), $11 R9(C), $12 R10(B), $13 R11(C), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 200)		LOADZ2	R8(P)	<-	V(6 '')+0 	{S}
+0001 ( 204)		LOADZ4	R0(F)	<-	V(8 '')+0 	{}
+0002 ( 204)		RELOP24	R1(B)[0..1]	<-	R0(F), CF:0.000000 (00000000)	{}
+0003 ( 204)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 1
+		==> 2
+L1: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 207)		STOREI1		<-	R8(P)+0, CC:45	{}
+0001 ( 206)		UNOP11	R0(F)	<-	R0(FF)	{}
+0002 ( 206)		STOREZ4		<-	V(8 '')+0 , R0(F)	{}
+0003 ( 212)		STOREC4		<-	V(0 '')+0 , R0(FF)	{}
+0004 ( 212)		JUMP		<-		{}
+		==> 300
+L300: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 212)		CALLN	R0(B)	<-	V(9 'isinf')+0 	{EC}
+0001 ( 210)		CONST	R9(C)[1..1]	<-	CI:1	{}
+0002 ( 212)		BRANCH		<-	R0(BF)	{}
+		==> 226
+		==> 8
+L226: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 214)		CONST	R0(I)[1..1]	<-	CI:1	{}
+0001 ( 216)		CONST	R1(I)[3..3]	<-	CI:3	{}
+0002 ( 212)		JUMP		<-		{}
+		==> 7
+L7: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 214)		LOADZ2	R2(P)	<-	V(4 '')+0 	{S}
+0001 ( 214)		LOADI1	R3(C)[0..247]	<-	R2(P)+3	{}
+0002 ( 214)		BINOP1	R3(C)[8..255]	<-	R3(CF)[0..247], CI:8	{}
+0003 ( 214)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[0..1]	{}
+0004 ( 214)		STOREI1		<-	R0(P)+0, R3(CF)[8..255]	{}
+0005 ( 215)		LOADI1	R3(C)[0..242]	<-	R2(P)+3	{}
+0006 ( 215)		BINOP1	R3(C)[13..255]	<-	R3(CF)[0..242], CI:13	{}
+0007 ( 215)		STOREI1		<-	R0(PF)+1, R3(CF)[13..255]	{}
+0008 ( 216)		LOADI1	R0(C)[-128..255]	<-	R2(PF)+3	{}
+0009 ( 216)		BINOP1	R2(C)[-128..255]	<-	R0(CF)[-128..255], CI:5	{}
+000a ( 216)		LEAI	R0(P)+0	<-	R8(P)+0, R1(IF)[2..3]	{}
+000b ( 216)		STOREI1		<-	R0(PF)+0, R2(CF)[-128..255]	{}
+000c ( 216)		BINOP1	R9(C)[3..4]	<-	R9(CF)[0..1], CI:3	{}
+000d ( 212)		JUMP		<-		{}
+		==> 9
+L9: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 330)		CONV37	R0(I)[0..255]	<-	R9(C)[-128..]	{}
+0001 ( 330)		LOADZ2	R1(P)	<-	V(4 '')+0 	{S}
+0002 ( 330)		LOADI1	R2(C)[-128..255]	<-	R1(P)+1	{}
+0003 ( 330)		RELOP28	R2(B)[0..1]	<-	R9(C)[-128..], R2(CF)[-128..255]	{}
+0004 ( 330)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 69
+		==> 71
+L69: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 332)		LOADI1	R2(B)[0..1]	<-	R1(P)+7	{}
+0001 ( 332)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 72
+		==> 73
+L72: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0001 ( 334)		JUMP		<-		{}
+		==> 75
+L75: <= D-1: (2) Head P570 C:/Program Files/oscar64/include/stdio.c
+0000 ( 334)		LOADI1	R0(C)[-128..255]	<-	R1(P)+1	{}
+0001 ( 334)		RELOP28	R0(B)[0..1]	<-	R9(C)[0..255], R0(CF)[-128..255]	{}
+0002 ( 334)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 76
+		==> 74
+L76: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 334)		CONV37	R0(I)[0..254]	<-	R9(C)[0..254]	{}
+0001 ( 335)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[0..254]	{}
+0002 ( 335)		STOREI1		<-	R0(PF)+0, CC:32	{}
+0003 ( 334)		BINOP1	R9(C)[1..255]	<-	R9(CF)[0..254], CI:1	{}
+0004 ( 334)		JUMP		<-		{}
+		==> 75
+L74: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 344)		LOADI1	R0(C)[-128..255]	<-	R1(PF)+1	{}
+0001 ( 347)		CONV37	R0(I)[0..255]	<-	R0(CF)[-128..255]	{}
+0002 ( 347)		RETV		<-	R0(IF)[0..255]	{}
+L73: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 339)		RELOP26	R2(B)[0..1]	<-	CC:1, R9(C)[0..254]	{}
+0001 ( 339)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 112
+		==> 82
+L112: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 339)		CONST	R5(C)[1..1]	<-	CI:1	{}
+0001 ( 340)		CONST	R2(I)[1..1]	<-	CI:1	{}
+0002 ( 340)		JUMP		<-		{}
+		==> 80
+L80: <= D-1: (2) Head P572 C:/Program Files/oscar64/include/stdio.c
+0000 ( 340)		LOADI1	R3(C)[-128..255]	<-	R1(P)+1	{}
+0001 ( 340)		CONV37	R3(I)[0..255]	<-	R3(CF)[-128..255]	{}
+0002 ( 340)		BINOP2	R3(I)[-254..254]	<-	R3(IF)[0..255], R2(I)[1..254]	{}
+0003 ( 340)		BINOP2	R4(I)[-254..254]	<-	R0(I)[0..255], R2(I)[1..254]	{}
+0004 ( 340)		LEAI	R4(P)+0	<-	R8(P)+0, R4(IF)[-254..254]	{}
+0005 ( 340)		LOADI1	R4(C)[-128..255]	<-	R4(PF)+0	{}
+0006 ( 340)		LEAI	R3(P)+0	<-	R8(P)+0, R3(IF)[-254..254]	{}
+0007 ( 340)		STOREI1		<-	R3(PF)+0, R4(CF)[-128..255]	{}
+0008 ( 340)		BINOP1	R2(I)[2..255]	<-	R2(IF)[1..254], CI:1	{}
+0009 ( 339)		BINOP1	R5(C)[2..255]	<-	R5(CF)[1..254], CI:1	{}
+000a ( 339)		RELOP26	R3(B)[0..1]	<-	R5(C)[2..255], R9(C)[0..254]	{}
+000b ( 339)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 80
+		==> 82
+L82: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 341)		CONST	R4(C)[0..0]	<-	CI:0	{}
+0001 ( 341)		JUMP		<-		{}
+		==> 83
+L83: <= D-1: (2) Head P571 C:/Program Files/oscar64/include/stdio.c
+0000 ( 341)		LOADI1	R2(C)[-128..255]	<-	R1(P)+1	{}
+0001 ( 341)		CONV37	R2(I)[0..255]	<-	R2(CF)[-128..255]	{}
+0002 ( 341)		BINOP2	R2(I)[-255..255]	<-	R2(IF)[0..255], R0(I)[0..255]	{}
+0003 ( 341)		CONV37	R3(I)[0..255]	<-	R4(C)[0..]	{}
+0004 ( 341)		RELOP28	R2(B)[0..1]	<-	R3(I)[0..255], R2(IF)[-255..255]	{}
+0005 ( 341)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 84
+		==> 74
+L84: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 342)		LEAI	R2(P)+0	<-	R8(P)+0, R3(IF)[0..254]	{}
+0001 ( 342)		STOREI1		<-	R2(PF)+0, CC:32	{}
+0002 ( 341)		BINOP1	R4(C)[1..]	<-	R4(CF)[0..], CI:1	{}
+0003 ( 341)		JUMP		<-		{}
+		==> 83
+L71: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 347)		RETV		<-	R0(IF)[0..255]	{}
+L8: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 222)		LOADZ2	R2(P)	<-	V(4 '')+0 	{S}
+0001 ( 222)		LOADI1	R0(C)[-128..255]	<-	R2(P)+2	{}
+0002 ( 222)		RELOP20	R1(B)[0..1]	<-	R0(C)[-128..255], CC:255	{}
+0003 ( 222)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 196
+		==> 197
+L196: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 222)		CONV37	R3(I)[0..255]	<-	R0(CF)[-128..255]	{}
+0001 ( 222)		JUMP		<-		{}
+		==> 198
+L198: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 222)		MOVE	R6(C)[0..255]	<-	R3(C)[0..255]	{}
+0001 ( 220)		CONST	R4(I)[0..0]	<-	CI:0	{}
+0002 ( 224)		LOADZ4	R0(F)	<-	V(8 '')+0 	{}
+0003 ( 224)		RELOP20	R1(B)[0..1]	<-	R0(F), CF:0.000000 (00000000)	{}
+0004 ( 224)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 95
+		==> 12
+L95: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 226)		RELOP21	R1(B)[0..1]	<-	R0(F), CF:1000.000000 (447a0000)	{}
+0001 ( 226)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 14
+		==> 94
+L14: <= D-1: (2) Head P577 C:/Program Files/oscar64/include/stdio.c
+0000 ( 229)		BINOP1	R4(I)[3..]	<-	R4(IF)[0..], CI:3	{}
+0001 ( 228)		BINOP5	R0(F)	<-	R0(FF), CF:1000.000000 (447a0000)	{}
+0002 ( 226)		RELOP21	R1(B)[0..1]	<-	R0(F), CF:1000.000000 (447a0000)	{}
+0003 ( 226)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 14
+		==> 94
+L94: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 232)		RELOP24	R1(B)[0..1]	<-	R0(F), CF:1.000000 (3f800000)	{}
+0001 ( 232)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 17
+		==> 93
+L17: <= D-1: (2) Head P576 C:/Program Files/oscar64/include/stdio.c
+0000 ( 235)		BINOP2	R4(I)	<-	R4(IF), CI:3	{}
+0001 ( 234)		BINOP3	R0(F)	<-	R0(FF), CF:1000.000000 (447a0000)	{}
+0002 ( 232)		RELOP24	R1(B)[0..1]	<-	R0(F), CF:1.000000 (3f800000)	{}
+0003 ( 232)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 17
+		==> 93
+L93: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 238)		RELOP21	R1(B)[0..1]	<-	R0(F), CF:10.000000 (41200000)	{}
+0001 ( 238)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 20
+		==> 12
+L20: <= D-1: (2) Head P575 C:/Program Files/oscar64/include/stdio.c
+0000 ( 241)		BINOP1	R4(I)	<-	R4(IF), CI:1	{}
+0001 ( 240)		BINOP5	R0(F)	<-	R0(FF), CF:10.000000 (41200000)	{}
+0002 ( 238)		RELOP21	R1(B)[0..1]	<-	R0(F), CF:10.000000 (41200000)	{}
+0003 ( 238)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 20
+		==> 12
+L12: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 247)		LOADG1	R7(C)[-128..255]	<-	V(-1 'sstack')+0 	{S}
+0001 ( 247)		RELOP19	R10(B)[0..1]	<-	R7(C)[-128..255], CC:101	{}
+0002 ( 246)		CONV37	R1(I)[0..255]	<-	R3(C)[0..255]	{}
+0003 ( 246)		BINOP1	R5(I)[1..256]	<-	R1(I)[0..255], CI:1	{}
+0004 ( 249)		RELOP19	R7(B)[0..1]	<-	R7(CF)[-128..255], CC:103	{S}
+0005 ( 249)		BRANCH		<-	R7(BF)[0..1]	{}
+		==> 22
+		==> 24
+L22: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 251)		RELOP23	R7(B)[0..1]	<-	R4(I), CI:3	{}
+0001 ( 251)		BRANCH		<-	R7(BF)[0..1]	{}
+		==> 25
+		==> 28
+L25: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 252)		CONST	R10(B)[1..1]	<-	CI:1	{}
+0001 ( 255)		JUMP		<-		{}
+		==> 30
+L30: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 278)		RELOP28	R1(B)[0..1]	<-	R5(C)[1..255], CC:7	{}
+0001 ( 278)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 41
+		==> 42
+L41: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 279)		BINOP16	R1(I)[4..24]	<-	R5(C)[1..6], CI:2	{}
+0001 ( 279)		LEAG	R1(P)[0..20]	<-	V(18 'fround5' A)+-4 , R1(IF)[4..24]	{}
+0002 ( 279)		LOADI4	R1(F)	<-	R1(PF)+0 {V(18 'fround5' A)} [0..20]	{}
+0003 ( 283)		JUMP		<-		{}
+		==> 312
+L312: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 281)		BINOP1	R0(F)	<-	R1(FF), R0(FF)	{}
+0001 ( 281)		STOREZ4		<-	V(8 '')+0 , R0(F)	{}
+0002 ( 283)		RELOP21	R1(B)[0..1]	<-	R0(F), CF:10.000000 (41200000)	{}
+0003 ( 283)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 44
+		==> 31
+L44: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 285)		BINOP5	R0(F)	<-	R0(FF), CF:10.000000 (41200000)	{}
+0001 ( 285)		STOREZ4		<-	V(8 '')+0 , R0(FF)	{}
+0002 ( 286)		BINOP1	R4(I)	<-	R4(IF), CI:1	{}
+0003 ( 283)		JUMP		<-		{}
+		==> 31
+L31: <= D-1: (4)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 291)		CONV37	R0(I)[1..255]	<-	R5(C)[1..255]	{}
+0001 ( 291)		CONV37	R1(I)[0..255]	<-	R6(CF)[-1..255]	{}
+0002 ( 291)		BINOP2	R3(I)[-254..255]	<-	R0(IF)[1..255], R1(IF)[0..255]	{}
+0003 ( 293)		RELOP27	R0(B)[0..1]	<-	R5(C)[1..255], CC:20	{}
+0004 ( 293)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 47
+		==> 49
+L47: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 294)		CONST	R5(C)[20..20]	<-	CI:20	{}
+0001 ( 296)		BRANCH		<-	R3(C)[-128..255]	{}
+		==> 91
+		==> 50
+L91: <= D-1: (3)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 299)		CONST	R11(C)[0..0]	<-	CI:0	{}
+0001 ( 301)		JUMP		<-		{}
+		==> 54
+L54: <= D-1: (2) Head P573 C:/Program Files/oscar64/include/stdio.c
+0000 ( 301)		RELOP19	R0(B)[0..1]	<-	R11(C)[0..19], R3(C)[-128..255]	{}
+0001 ( 301)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 57
+		==> 59
+L57: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 302)		CONV37	R0(I)[0..255]	<-	R9(C)[0..]	{}
+0001 ( 302)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[0..255]	{}
+0002 ( 302)		STOREI1		<-	R0(PF)+0, CC:46	{}
+0003 ( 302)		BINOP1	R9(C)[1..]	<-	R9(CF)[0..], CI:1	{}
+0004 ( 303)		JUMP		<-		{}
+		==> 59
+L59: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 304)		CONV37	R0(I)[0..255]	<-	R9(C)[0..]	{}
+0001 ( 304)		LEAI	R6(P)+0	<-	R8(P)+0, R0(IF)[0..255]	{}
+0002 ( 303)		RELOP27	R0(B)[0..1]	<-	R11(C)[0..19], CC:6	{}
+0003 ( 303)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 60
+		==> 61
+L60: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 304)		STOREI1		<-	R6(PF)+0, CC:48	{}
+0001 ( 299)		JUMP		<-		{}
+		==> 53
+L53: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 304)		BINOP1	R9(C)[1..]	<-	R9(CF)[0..], CI:1	{}
+0001 ( 299)		BINOP1	R11(C)[1..20]	<-	R11(CF)[0..19], CI:1	{}
+0002 ( 299)		RELOP28	R0(B)[0..1]	<-	R11(C)[1..20], R5(C)[1..20]	{}
+0003 ( 299)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 54
+		==> 56
+L56: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 314)		BRANCH		<-	R10(BF)[0..1]	{}
+		==> 63
+		==> 9
+L63: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 316)		CONV37	R0(I)[1..254]	<-	R9(C)[1..254]	{}
+0001 ( 316)		LOADI1	R1(C)[0..251]	<-	R2(PF)+3	{}
+0002 ( 316)		BINOP1	R1(C)[4..255]	<-	R1(CF)[0..251], CI:4	{}
+0003 ( 316)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[1..254]	{}
+0004 ( 316)		STOREI1		<-	R0(PF)+0, R1(CF)[4..255]	{}
+0005 ( 316)		BINOP1	R9(C)[2..255]	<-	R9(CF)[1..254], CI:1	{}
+0006 ( 319)		CONV37	R0(I)[2..255]	<-	R9(C)[2..255]	{}
+0007 ( 319)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[2..255]	{}
+0008 ( 317)		RELOP24	R1(B)[0..1]	<-	R4(I), CI:0	{}
+0009 ( 317)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 66
+		==> 67
+L66: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 319)		STOREI1		<-	R0(PF)+0, CC:45	{}
+0001 ( 320)		UNOP11	R4(I)[1..32768]	<-	R4(IF)[-32768..-1]	{}
+0002 ( 317)		JUMP		<-		{}
+		==> 68
+L68: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 319)		BINOP1	R9(C)[-128..255]	<-	R9(CF)[2..255], CI:1	{}
+0001 ( 325)		CONV37	R0(I)[0..255]	<-	R9(C)[-128..255]	{}
+0002 ( 325)		BINOP5	R1(I)	<-	R4(I)[0..32768], CI:10	{}
+0003 ( 325)		BINOP1	R1(I)	<-	R1(IF), CI:48	{}
+0004 ( 325)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[0..255]	{}
+0005 ( 325)		STOREI1		<-	R0(PF)+0, R1(CF)	{}
+0006 ( 325)		BINOP1	R9(C)[-128..255]	<-	R9(CF)[-128..255], CI:1	{}
+0007 ( 326)		CONV37	R0(I)[0..255]	<-	R9(C)[-128..255]	{}
+0008 ( 326)		BINOP7	R4(I)	<-	R4(IF)[0..32768], CI:10	{}
+0009 ( 326)		BINOP1	R4(I)	<-	R4(IF), CI:48	{}
+000a ( 326)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[0..255]	{}
+000b ( 326)		STOREI1		<-	R0(PF)+0, R4(CF)	{}
+000c ( 326)		BINOP1	R9(C)[-128..255]	<-	R9(CF)[-128..255], CI:1	{}
+000d ( 314)		JUMP		<-		{}
+		==> 9
+L67: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 323)		STOREI1		<-	R0(PF)+0, CC:43	{}
+0001 ( 317)		JUMP		<-		{}
+		==> 68
+L61: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 307)		LOADZ4	R0(F)	<-	V(8 '')+0 	{}
+0001 ( 307)		CONV29	R7(I)	<-	R0(F)	{}
+0002 ( 308)		CONV30	R1(F)	<-	R7(I)	{}
+0003 ( 308)		BINOP2	R0(F)	<-	R0(FF), R1(FF)	{}
+0004 ( 309)		BINOP3	R0(F)	<-	R0(FF), CF:10.000000 (41200000)	{}
+0005 ( 309)		STOREZ4		<-	V(8 '')+0 , R0(FF)	{}
+0006 ( 310)		BINOP1	R7(I)	<-	R7(IF), CI:48	{}
+0007 ( 310)		STOREI1		<-	R6(PF)+0, R7(CF)	{}
+0008 ( 299)		JUMP		<-		{}
+		==> 53
+L50: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 297)		CONV37	R0(I)[0..1]	<-	R9(C)[0..1]	{}
+0001 ( 297)		LEAI	R0(P)+0	<-	R8(P)+0, R0(IF)[0..1]	{}
+0002 ( 297)		STOREI1		<-	R0(PF)+0, CC:48	{}
+0003 ( 297)		BINOP1	R9(C)[1..2]	<-	R9(CF)[0..1], CI:1	{}
+0004 ( 299)		JUMP		<-		{}
+		==> 91
+L49: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 296)		BRANCH		<-	R3(C)[-128..255]	{}
+		==> 91
+		==> 50
+L42: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 281)		LOADG4	R1(F)	<-	V(18 'fround5' A)+24 	{}
+0001 ( 283)		JUMP		<-		{}
+		==> 312
+L28: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 251)		RELOP24	R7(B)[0..1]	<-	R4(I)[-32768..3], CI:0	{}
+0001 ( 251)		BRANCH		<-	R7(BF)[0..1]	{}
+		==> 25
+		==> 24
+L24: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 255)		BRANCH		<-	R10(B)[0..1]	{}
+		==> 30
+		==> 92
+L92: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 257)		RELOP24	R5(B)[0..1]	<-	R4(I), CI:0	{}
+0001 ( 257)		BRANCH		<-	R5(BF)[0..1]	{}
+		==> 33
+		==> 34
+L33: <= D-1: (2) Head P574 C:/Program Files/oscar64/include/stdio.c
+0000 ( 259)		BINOP5	R0(F)	<-	R0(FF), CF:10.000000 (41200000)	{}
+0001 ( 260)		BINOP1	R4(I)[-32767..0]	<-	R4(IF)[-32768..-1], CI:1	{}
+0002 ( 257)		RELOP24	R5(B)[0..1]	<-	R4(I)[-32767..0], CI:0	{}
+0003 ( 257)		BRANCH		<-	R5(BF)[0..1]	{}
+		==> 33
+		==> 34
+L34: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 263)		BINOP1	R1(I)[0..33022]	<-	R1(IF)[0..255], R4(I)[0..32767]	{}
+0001 ( 263)		BINOP1	R5(I)[1..33023]	<-	R1(IF)[0..33022], CI:1	{}
+0002 ( 265)		RELOP28	R1(B)[0..1]	<-	R5(C)[1..33023], CC:7	{}
+0003 ( 265)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 35
+		==> 36
+L35: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 266)		BINOP16	R1(I)[4..24]	<-	R5(I)[1..6], CI:2	{}
+0001 ( 266)		LEAG	R1(P)[0..20]	<-	V(18 'fround5' A)+-4 , R1(IF)[4..24]	{}
+0002 ( 266)		LOADI4	R1(F)	<-	R1(PF)+0 {V(18 'fround5' A)} [0..20]	{}
+0003 ( 270)		JUMP		<-		{}
+		==> 319
+L319: <= D-1: (2)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 268)		BINOP1	R0(F)	<-	R1(FF), R0(FF)	{}
+0001 ( 268)		STOREZ4		<-	V(8 '')+0 , R0(F)	{}
+0002 ( 270)		RELOP21	R1(B)[0..1]	<-	R0(F), CF:10.000000 (41200000)	{}
+0003 ( 270)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 38
+		==> 31
+L38: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 272)		BINOP5	R0(F)	<-	R0(FF), CF:10.000000 (41200000)	{}
+0001 ( 272)		STOREZ4		<-	V(8 '')+0 , R0(FF)	{}
+0002 ( 273)		BINOP1	R6(C)[-1..254]	<-	R3(CF)[0..255], CI:-1	{}
+0003 ( 270)		JUMP		<-		{}
+		==> 31
+L36: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 268)		LOADG4	R1(F)	<-	V(18 'fround5' A)+24 	{}
+0001 ( 270)		JUMP		<-		{}
+		==> 319
+L197: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 222)		CONST	R3(I)[6..6]	<-	CI:6	{}
+0001 ( 222)		JUMP		<-		{}
+		==> 198
+L2: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 212)		STOREC4		<-	V(0 '')+0 , R0(FF)	{}
+0001 ( 209)		LOADZ2	R0(P)	<-	V(4 '')+0 	{S}
+0002 ( 209)		LOADI1	R0(B)[0..1]	<-	R0(PF)+6	{}
+0003 ( 209)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 4
+		==> 3
+L4: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 210)		STOREI1		<-	R8(P)+0, CC:43	{}
+0001 ( 212)		JUMP		<-		{}
+		==> 300
+L3: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 212)		CALLN	R0(B)	<-	V(9 'isinf')+0 	{EC}
+0001 ( 202)		CONST	R9(C)[0..0]	<-	CI:0	{}
+0002 ( 212)		BRANCH		<-	R0(BF)	{}
+		==> 228
+		==> 8
+L228: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/stdio.c
+0000 ( 214)		CONST	R0(I)[0..0]	<-	CI:0	{}
+0001 ( 216)		CONST	R1(I)[2..2]	<-	CI:2	{}
+0002 ( 212)		JUMP		<-		{}
+		==> 7
+--------------------------------------------------------------------
+isinf: C:/Program Files/oscar64/include/math.h:26
+$00 R0(F), 
+L0: <= D-1: (1)  P-1 C:/Program Files/oscar64/include/math.c
+0000 ( 224)		LOADZ4	R0(F)	<-	V(0 '')+0 	{S}
+0001 ( 224)		STOREG4		<-	V(17 'x')+0 , R0(FF)	{}
+0002 ( 226)		LOADG2	R0(I)[-32768..65535]	<-	V(17 'x')+2 	{}
+0003 ( 226)		BINOP17	R0(I)[0..511]	<-	R0(IF)[-32768..65535], CI:7	{}
+0004 ( 226)		BINOP9	R0(I)[0..255]	<-	R0(IF)[0..511], CI:255	{}
+0005 ( 226)		RELOP19	R0(B)[0..1]	<-	R0(IF)[0..255], CI:255	{}
+0006 ( 226)		RETV		<-	R0(BF)[0..1]	{}
